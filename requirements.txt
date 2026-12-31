@@ -1,3 +1,4 @@
 # Only the Python CLI engine (stegocomms.py) needs this.
 # The browser tool (cover_studio.html) has zero dependencies.
-cryptography>=42
+cryptography>=42; python_version < "3.11"
+cryptography>=51.0.1; python_version >= "3.11"
