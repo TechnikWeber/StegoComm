@@ -7,6 +7,7 @@
   <a href="https://github.com/TechnikWeber/StegoComm/actions/workflows/ci.yml"><img alt="tests" src="https://img.shields.io/github/actions/workflow/status/TechnikWeber/StegoComm/ci.yml?branch=main&label=tests"></a>
   <img alt="Platform: browser | Python CLI" src="https://img.shields.io/badge/platform-browser%20%7C%20Python%20CLI-blue">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 <p>
